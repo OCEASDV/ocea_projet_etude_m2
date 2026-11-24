@@ -8,11 +8,11 @@
 1. [Principes généraux](#1-principes-généraux)
 2. [Arborescence du dépôt](#2-architecture-du-dépôt)
 3. [Conventions de nommage](#3-conventions-de-nommage)
-4. [Application React Native](#6-application-react-native)
-5. [Commentaires et documentation](#7-commentaires-et-documentation)
-6. [Tests et qualité](#10-tests-et-qualité)
-7. [Git : branches et commits](#11-git--branches-et-commits)
-8. [Intégration Jira](#13-intégration-jira)
+4. [Application React Native](#4-application-react-native)
+5. [Commentaires et documentation](#5-commentaires-et-documentation)
+6. [Tests et qualité](#6-tests-et-qualité)
+7. [Git : branches et commits](#7-git--branches-et-commits)
+8. [Intégration Jira](#8-intégration-jira)
 
 ---
 
@@ -73,10 +73,10 @@ project/
 ## 3. Conventions de nommage
 
 | Élément | Convention | Exemple 
-|---|---|---|---|
+|---|---|---
 | Variables | `camelCase` | `currentUser`, `isLoading` 
 | Fonctions | `camelCase`, verbe explicite | `fetchUserProfile()` 
-| Classes | `PascalCase` | `UserService`, `ApiError` | `user_service` |
+| Classes | `PascalCase` | `UserService`, `ApiError` | `user_service` 
 | Composants React Native | `PascalCase` | `ProfileScreen`, `UserCard`
 | Objets de configuration | `camelCase` | `apiConfig` 
 | Fichiers de composants | `PascalCase` | `UserCard.tsx` / `UserCard.jsx`
@@ -151,12 +151,30 @@ count += 1;
 
 Utiliser une branche principale protégée `main`. Toute fonctionnalité ou correction passe par une branche dédiée et une pull request, sauf procédure d'urgence explicitement prévue.
 
+main
+develop
+chore
+feature
+
+Lorsqu'une branche a été merge, on la supprime. 
+
 ### Conventional Commits
 
+Doc Gitmoji -> https://gitmoji.dev/
+
 Format :
-git commit -m "feat: LOOT-42 - ajout de la création d'une chasse au trésor"
+git commit -m ":sparkles: LOOTOPIA-42 - add hunt feature"
 
 "LOOTOPIA-XX" est la référence du ticket en question.
+
+Type de commit : 
+feat 
+fix
+doc
+style
+refactor
+test
+chore
 
 ## 8. Intégration Jira
 
